@@ -1,0 +1,11 @@
+jupyter
+pandas>=2.2
+numpy>=2.0
+matplotlib>=3.9
+seaborn>=0.13.2
+scikit-learn>=1.5
+statsmodels>=0.15
+xgboost>=2.1
+tensorflow>=2.18
+requests
+lxml
